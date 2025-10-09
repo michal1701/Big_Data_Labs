@@ -6,6 +6,7 @@ env/
 
 # Data files
 files/
+files_lab1/
 
 # Python cache
 __pycache__/
@@ -37,7 +38,8 @@ MANIFEST
 # PyInstaller
 *.manifest
 *.spec
-
+*.csv
+*.yml
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
